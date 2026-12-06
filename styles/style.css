@@ -1,1 +1,48 @@
-/* место для вашего кода */
+body {
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #000000;
+}
+
+.header {
+  padding: 92px 50px 96px;
+}
+
+.cover {
+  position: relative;
+  min-height: 757px;
+  padding: 165px 50px 50px;
+  background-image: url("../images/cover.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.lots {
+  margin-top: 180px;
+  padding: 0 24px;
+}
+
+.card_type_film {
+  background-image: url("../images/card-film.jpg");
+}
+
+.card_type_book {
+  background-image: url("../images/card-book.jpg");
+}
+
+.card_type_picture {
+  background-image: url("../images/card-picture.jpg");
+}
+
+.about {
+  margin-top: 150px;
+  padding: 0 24px;
+}
+
+.footer {
+  margin-top: 150px;
+  padding: 50px;
+}
