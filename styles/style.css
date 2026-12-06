@@ -126,9 +126,53 @@ body {
   cursor: pointer;
 }
 
+.section-title {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
 .lots {
   margin-top: 180px;
   padding: 0 24px;
+}
+
+.lots__heading {
+  margin-bottom: 40px;
+  padding: 0 40px;
+}
+
+.lots__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+}
+
+.lots__card-list-item {
+  width: 334px;
+  min-height: 596px;
+}
+
+.card-link {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 48px 40px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #ffffff;
 }
 
 .card_type_film {
@@ -141,6 +185,35 @@ body {
 
 .card_type_picture {
   background-image: url("../images/card-lot-03.jpg");
+}
+
+.card__title,
+.card__text {
+  position: relative;
+  z-index: 1;
+}
+
+.card__title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: underline;
+}
+
+.card__text {
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.lots__look-more-link {
+  display: inline-block;
+  margin: 40px 0 0 40px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: inherit;
+  text-transform: uppercase;
 }
 
 .about {
